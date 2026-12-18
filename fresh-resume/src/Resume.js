@@ -8,7 +8,7 @@ const Resume = () => {
         <div className="contact-info">
           <span>📱 +91-8495900723</span>
           <span>✉️ santhoshkumar@gmail.com</span>
-          <span>🔗 <a href="https://linkedin.com/in/santhoshkumar" target="_blank" rel="noopener noreferrer">LinkedIn</a></span>
+          <span>🔗 <a href="https://www.linkedin.com/in/santhosh-kumar-n-4b4b84310/" target="_blank" rel="noopener noreferrer">LinkedIn</a></span>
           <span>💻 <a href="https://github.com/santhosh12133" target="_blank" rel="noopener noreferrer">GitHub</a></span>
         </div>
       </header>
@@ -16,8 +16,8 @@ const Resume = () => {
       <section className="summary-section">
         <h2>Professional Summary</h2>
         <p>
-          Motivated Software Engineer eager to contribute to impactful real-world projects and grow in a collaborative environment. 
-          Strong in debugging, problem-solving, critical thinking, and teamwork. Focused on building clean, reliable, and scalable solutions.
+          MCA graduate with experience building REST APIs, mobile apps and document processing services.
+          My recent work includes checking geotagged photos for CivicFix and retrieving policy clauses for medical claim reviews.
         </p>
       </section>
 
@@ -26,15 +26,15 @@ const Resume = () => {
         <div className="skills-grid">
           <div className="skill-group">
             <h3>Frontend</h3>
-            <p>HTML, CSS, Bootstrap, React.js, JavaScript (basic)</p>
+            <p>HTML, CSS, Bootstrap, React.js, JavaScript, TypeScript</p>
           </div>
           <div className="skill-group">
             <h3>Backend</h3>
-            <p>Node.js, Express.js, RESTful APIs</p>
+            <p>FastAPI, Node.js, Express.js, REST APIs</p>
           </div>
           <div className="skill-group">
             <h3>Databases</h3>
-            <p>MySQL, MongoDB, PostgreSQL (basic)</p>
+            <p>MySQL, MongoDB, PostgreSQL</p>
           </div>
           <div className="skill-group">
             <h3>DevOps & Cloud</h3>
@@ -59,10 +59,10 @@ const Resume = () => {
         <div className="education-item">
           <div className="education-header">
             <h3>Master of Computer Applications (MCA)</h3>
-            <span className="year">Expected 2026</span>
+            <span className="year">2026</span>
           </div>
           <p className="institution">Nitte Meenakshi Institute of Technology, Bangalore</p>
-          <p className="details">CGPA: 7.0 / 10</p>
+          <p className="details">CGPA: 7.53 / 10</p>
         </div>
         <div className="education-item">
           <div className="education-header">
@@ -78,8 +78,28 @@ const Resume = () => {
         <h2>Internship Experience</h2>
         <div className="experience-item">
           <div className="experience-header">
+            <h3>AI/ML Intern</h3>
+            <span className="year">April 2026 – July 2026</span>
+          </div>
+          <p className="company">DigitalTransols AI Pvt Ltd</p>
+          <ul className="achievements">
+            <li>Built FastAPI services to ingest policy documents and retrieve relevant passages for claim review.</li>
+          </ul>
+        </div>
+        <div className="experience-item">
+          <div className="experience-header">
+            <h3>Software Developer Intern</h3>
+            <span className="year">October 2025 – March 2026</span>
+          </div>
+          <p className="company">Truyon Technologies</p>
+          <ul className="achievements">
+            <li>Connected React screens to Express APIs and checked API results against PostgreSQL records.</li>
+          </ul>
+        </div>
+        <div className="experience-item">
+          <div className="experience-header">
             <h3>Jr. Web Developer Intern</h3>
-            <span className="year">May 2024 – June 2024</span>
+            <span className="year">May 2024 – October 2024</span>
           </div>
           <p className="company">Rats Technologies</p>
           <p className="tools"><strong>Tools:</strong> Python, MySQL, Bootstrap</p>
@@ -96,7 +116,7 @@ const Resume = () => {
         <h2>Projects</h2>
         <div className="project-item">
           <div className="project-header">
-            <h3>CivicFix — Crowdsourced Civic Issue Reporting System</h3>
+            <h3><a href="https://github.com/santhosh12133/CivicGuardAI">CivicFix</a> — Crowdsourced Civic Issue Reporting System</h3>
             <span className="year">2025</span>
           </div>
           <ul className="project-details">
@@ -108,7 +128,7 @@ const Resume = () => {
         </div>
         <div className="project-item">
           <div className="project-header">
-            <h3>Learnato — Real-Time Discussion Forum</h3>
+            <h3><a href="https://github.com/santhosh12133/learnato-forum">Learnato</a> — Real-Time Discussion Forum</h3>
             <span className="year">2025</span>
           </div>
           <ul className="project-details">
@@ -133,7 +153,7 @@ const Resume = () => {
       </section>
 
       <footer className="footer-section">
-        <p>© 2025 Santhosh Kumar N. All rights reserved.</p>
+        <p>© 2026 Santhosh Kumar N. All rights reserved.</p>
       </footer>
     </main>
   );
